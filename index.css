@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #081c15;
+  color: white;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 52px;
+  color: #ffd166;
+}
+
+.card {
+  background: rgba(255,255,255,0.06);
+  padding: 25px;
+  border-radius: 18px;
+  margin-bottom: 30px;
+}
+
+.question {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.options button {
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.selected {
+  background: #52b788;
+  color: black;
+}
+
+.next-btn {
+  margin-top: 25px;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 12px;
+  background: #ffd166;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.result {
+  text-align: center;
+}
